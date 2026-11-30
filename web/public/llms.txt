@@ -1,0 +1,68 @@
+# Bullish Hammer
+
+> Bullish Hammer is a free candlestick pattern scanner for forex, gold and crypto. It shows which patterns (hammers, engulfing candles, dojis, stars and more) formed on the H1, H4 and D1 charts of 13 markets, updated every hour, plus free trading calculators, an economic calendar and daily market news.
+
+Key facts:
+- Free to use, no sign-up; educational information only, not financial advice
+- Markets: EURUSD, GBPUSD, USDJPY, USDCHF, USDCAD, AUDUSD, NZDUSD, EURGBP, EURJPY, GBPJPY, XAUUSD, BTCUSD, ETHUSD
+- Timeframes: H1, H4, D1; scanner updated hourly
+- Funded by broker affiliate links (see the affiliate disclosure)
+- Contact: hello@bullishhammer.com
+
+## Scanner
+
+- [Candlestick pattern scanner (all markets)](https://www.bullishhammer.com/scanner)
+- [EURUSD patterns today](https://www.bullishhammer.com/scanner/eurusd)
+- [GBPUSD patterns today](https://www.bullishhammer.com/scanner/gbpusd)
+- [USDJPY patterns today](https://www.bullishhammer.com/scanner/usdjpy)
+- [USDCHF patterns today](https://www.bullishhammer.com/scanner/usdchf)
+- [USDCAD patterns today](https://www.bullishhammer.com/scanner/usdcad)
+- [AUDUSD patterns today](https://www.bullishhammer.com/scanner/audusd)
+- [NZDUSD patterns today](https://www.bullishhammer.com/scanner/nzdusd)
+- [EURGBP patterns today](https://www.bullishhammer.com/scanner/eurgbp)
+- [EURJPY patterns today](https://www.bullishhammer.com/scanner/eurjpy)
+- [GBPJPY patterns today](https://www.bullishhammer.com/scanner/gbpjpy)
+- [XAUUSD patterns today](https://www.bullishhammer.com/scanner/xauusd)
+- [BTCUSD patterns today](https://www.bullishhammer.com/scanner/btcusd)
+- [ETHUSD patterns today](https://www.bullishhammer.com/scanner/ethusd)
+
+## Candlestick pattern library
+
+- [All 15 patterns explained](https://www.bullishhammer.com/patterns)
+- [Bullish Hammer](https://www.bullishhammer.com/patterns/bullish-hammer): meaning, how to identify it, and where it formed today
+- [Inverted Hammer](https://www.bullishhammer.com/patterns/inverted-hammer): meaning, how to identify it, and where it formed today
+- [Hanging Man](https://www.bullishhammer.com/patterns/hanging-man): meaning, how to identify it, and where it formed today
+- [Shooting Star](https://www.bullishhammer.com/patterns/shooting-star): meaning, how to identify it, and where it formed today
+- [Bullish Engulfing](https://www.bullishhammer.com/patterns/bullish-engulfing): meaning, how to identify it, and where it formed today
+- [Bearish Engulfing](https://www.bullishhammer.com/patterns/bearish-engulfing): meaning, how to identify it, and where it formed today
+- [Bullish Harami](https://www.bullishhammer.com/patterns/bullish-harami): meaning, how to identify it, and where it formed today
+- [Bearish Harami](https://www.bullishhammer.com/patterns/bearish-harami): meaning, how to identify it, and where it formed today
+- [Doji](https://www.bullishhammer.com/patterns/doji): meaning, how to identify it, and where it formed today
+- [Dragonfly Doji](https://www.bullishhammer.com/patterns/dragonfly-doji): meaning, how to identify it, and where it formed today
+- [Gravestone Doji](https://www.bullishhammer.com/patterns/gravestone-doji): meaning, how to identify it, and where it formed today
+- [Morning Star](https://www.bullishhammer.com/patterns/morning-star): meaning, how to identify it, and where it formed today
+- [Evening Star](https://www.bullishhammer.com/patterns/evening-star): meaning, how to identify it, and where it formed today
+- [Tweezer Top](https://www.bullishhammer.com/patterns/tweezer-top): meaning, how to identify it, and where it formed today
+- [Tweezer Bottom](https://www.bullishhammer.com/patterns/tweezer-bottom): meaning, how to identify it, and where it formed today
+
+## Tools
+
+- [Position size (lot size) calculator](https://www.bullishhammer.com/tools/position-size)
+- [Pip value calculator](https://www.bullishhammer.com/tools/pip-value)
+- [Margin calculator](https://www.bullishhammer.com/tools/margin)
+- [Forex market hours / session clock](https://www.bullishhammer.com/tools/sessions)
+- [Economic calendar](https://www.bullishhammer.com/calendar)
+- [Forex and gold news today](https://www.bullishhammer.com/news)
+
+## Brokers
+
+- [XM vs IC Markets](https://www.bullishhammer.com/brokers)
+- [IC Markets review](https://www.bullishhammer.com/brokers/ic-markets)
+- [XM review](https://www.bullishhammer.com/brokers/xm)
+
+## About
+
+- [About Bullish Hammer](https://www.bullishhammer.com/about)
+- [Affiliate disclosure](https://www.bullishhammer.com/affiliate-disclosure)
+- [Risk warning](https://www.bullishhammer.com/risk-warning)
+- [Disclaimer](https://www.bullishhammer.com/disclaimer)
