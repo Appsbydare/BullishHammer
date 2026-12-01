@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { getBrokers, getPatterns, getScannerStatus, getSignals, getSymbols } from "@/lib/data";
 import { getPublishedNews } from "@/lib/news/data";
@@ -10,6 +11,8 @@ import BrokerAside from "@/components/BrokerAside";
 import JsonLd from "@/components/JsonLd";
 
 export const revalidate = 3600;
+
+export const metadata: Metadata = { alternates: { canonical: "/" } };
 
 const TOOLS = [
   { href: "/tools/position-size", title: "Position size calculator", text: "Find the right lot size from your balance, risk % and stop loss." },
@@ -34,7 +37,13 @@ export default async function HomePage() {
   return (
     <>
       <JsonLd
-        data={{ "@context": "https://schema.org", "@type": "WebSite", name: SITE.name, url: SITE.url, description: SITE.description }}
+        data={{
+          "@context": "https://schema.org",
+          "@graph": [
+            { "@type": "Organization", "@id": `${SITE.url}/#org`, name: SITE.name, url: SITE.url, logo: `${SITE.url}/logo-mark.png`, email: SITE.contactEmail },
+            { "@type": "WebSite", "@id": `${SITE.url}/#website`, name: SITE.name, url: SITE.url, description: SITE.description, publisher: { "@id": `${SITE.url}/#org` } },
+          ],
+        }}
       />
       <section className="hero">
         <div className="container hero-grid">

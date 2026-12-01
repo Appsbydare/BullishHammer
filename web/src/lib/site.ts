@@ -1,7 +1,9 @@
 export const SITE = {
   name: "Bullish Hammer",
   domain: "bullishhammer.com",
-  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://bullishhammer.com").replace(/\/$/, ""),
+  // The live site is www.bullishhammer.com (the bare domain redirects there), so canonical URLs, the sitemap
+  // and structured data must use www even if NEXT_PUBLIC_SITE_URL still says the bare domain.
+  url: (process.env.NEXT_PUBLIC_SITE_URL || "https://www.bullishhammer.com").replace(/\/$/, "").replace("://bullishhammer.com", "://www.bullishhammer.com"),
   tagline: "Free candlestick pattern scanner for forex, gold and crypto",
   description:
     "Free candlestick pattern scanner for forex, gold and crypto. See hammers, engulfing candles, dojis and more on H1, H4 and D1, updated every hour.",

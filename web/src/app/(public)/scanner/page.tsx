@@ -2,7 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { Suspense } from "react";
 import { getBrokers, getPatterns, getScannerStatus, getSignals, getSymbols } from "@/lib/data";
-import { NOT_ADVICE } from "@/lib/site";
+import { NOT_ADVICE, SITE } from "@/lib/site";
+import JsonLd from "@/components/JsonLd";
 import { timeAgo } from "@/lib/format";
 import ScannerExplorer from "@/components/ScannerExplorer";
 import SignalTable from "@/components/SignalTable";
@@ -30,6 +31,19 @@ export default async function ScannerPage() {
     <div className="container">
       <div className="page-head">
         <p className="eyebrow">Pattern scanner</p>
+        <JsonLd
+          data={{
+            "@context": "https://schema.org",
+            "@type": "WebApplication",
+            name: "Bullish Hammer candlestick pattern scanner",
+            url: `${SITE.url}/scanner`,
+            applicationCategory: "FinanceApplication",
+            operatingSystem: "Any (web browser)",
+            description: "Free scanner showing candlestick patterns on forex, gold and crypto (H1, H4, D1), updated every hour.",
+            offers: { "@type": "Offer", price: "0", priceCurrency: "USD" },
+            publisher: { "@type": "Organization", name: SITE.name, url: SITE.url },
+          }}
+        />
         <h1>Candlestick pattern scanner</h1>
         <p>
           Every pattern detected on closed H1, H4 and D1 candles across {symbols.length} markets.
