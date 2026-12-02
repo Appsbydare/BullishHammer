@@ -4,6 +4,7 @@ import "./globals.css";
 import { SITE } from "@/lib/site";
 import { CookieConsent } from "@/components/CookieConsent";
 import { GoogleAnalytics } from "@/components/GoogleAnalytics";
+import { VisitCounter } from "@/components/VisitCounter";
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "swap" });
 
@@ -25,6 +26,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         {children}
         {/* GA4, cookieless until the visitor accepts the cookie banner */}
         <GoogleAnalytics id="G-ZCCMM18RC7" consent />
+        <VisitCounter site="bullishhammer" />
         <CookieConsent />
       </body>
     </html>
